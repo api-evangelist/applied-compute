@@ -72,6 +72,10 @@ Applied Compute is a San Francisco AI company founded in 2025 by former OpenAI r
 
 Everything profiled for Applied Compute is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/applied-compute/](https://apis.io/providers/applied-compute/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Applied Compute API](https://apis.io/apis/applied-compute/applied-compute-api/) — Applied Compute API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -81,6 +85,29 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [applied-compute](https://apis.io/servers/applied-compute/applied-compute/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PostV1ChatCompletionsRequest](https://apis.io/schemas/applied-compute/applied-compute-post-v1-chat-completions-request/)
+- [PostV1InferenceDeploymentsInferDeploymentIdMetricsQueryReque](https://apis.io/schemas/applied-compute/applied-compute-post-v1-inference-deployments-infer-deployment-id-metrics-query-reque/)
+- [PostV1InferenceDeploymentsInferDeploymentIdMetricsQueryRespo](https://apis.io/schemas/applied-compute/applied-compute-post-v1-inference-deployments-infer-deployment-id-metrics-query-respo/)
+- [PostV1InferenceDeploymentsInferDeploymentIdRequest](https://apis.io/schemas/applied-compute/applied-compute-post-v1-inference-deployments-infer-deployment-id-request/)
+- [PostV1RoutersRequest](https://apis.io/schemas/applied-compute/applied-compute-post-v1-routers-request/)
+- [PutV1RoutersRouteridRequest](https://apis.io/schemas/applied-compute/applied-compute-put-v1-routers-routerid-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Applied Compute Context](https://apis.io/jsonld/applied-compute/applied-compute-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Applied Compute API Rules](https://apis.io/rules/applied-compute/applied-compute-rules/)
 
 #### Security (1)
 
@@ -94,25 +121,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.appliedcompute.com)
 - [Documentation](https://docs.appliedcompute.com)
+- [Getting started](https://docs.appliedcompute.com/quickstart)
+- [API reference](https://docs.appliedcompute.com/reference/client)
 - [Blog](https://www.appliedcompute.com/blog)
+- [Trust centre](https://trust.appliedcompute.com/)
 - [Terms of service](https://www.appliedcompute.com/legals/terms-of-service)
 - [Privacy policy](https://www.appliedcompute.com/legals/privacy-policy)
 - [GitHub](https://github.com/Applied-Compute)
 
 ## API Evangelist rating
 
-**Kin Score 9.8** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 14.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 51.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
-| Developer ergonomics | 2.4 |
-| Access clarity | 21.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 27.7 |
 
-**Agent readiness 2.2** — human-only
+**Agent readiness 2.8** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -135,8 +165,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/applied-compute/](https://apis.io/providers/applied-compute/).
 
